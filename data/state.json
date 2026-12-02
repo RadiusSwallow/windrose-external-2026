@@ -1,0 +1,14 @@
+{
+  "build": "spyt-9b62ca",
+  "stack": [
+    "bash",
+    "rust",
+    "lua"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 669
+}
