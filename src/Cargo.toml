@@ -1,0 +1,6 @@
+[package]
+name = "windrose_external_2026"
+version = "0.2.9"
+edition = "2021"
+
+[dependencies]
