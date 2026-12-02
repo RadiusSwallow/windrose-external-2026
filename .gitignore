@@ -1,0 +1,5 @@
+# spyt-9b62ca
+*.lock.bak
+*.out
+Thumbs.db
+*.luac
